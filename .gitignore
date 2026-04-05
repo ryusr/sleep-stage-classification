@@ -1,0 +1,23 @@
+# Competition dataset
+train/
+test_segment/
+sample_submission.csv
+
+# Generated outputs
+artifacts/
+submission.csv
+
+# Notebook and Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Local helper used during notebook generation
+build_sleep_stage_notebook.py
+
